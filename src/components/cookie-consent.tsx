@@ -76,8 +76,8 @@ function loadAnalytics() {
 
   window.dataLayer = window.dataLayer || [];
 
-  window.gtag = function (...args: unknown[]) {
-    window.dataLayer.push(args);
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
   };
 
   window.gtag("consent", "default", {
