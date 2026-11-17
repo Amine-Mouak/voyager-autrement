@@ -15,6 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { I18nProvider } from "@/lib/i18n";
 import { Header, Footer, MobileCta } from "@/components/site";
 import { Toaster } from "@/components/ui/sonner";
+import { CookieConsent } from "@/components/cookie-consent";
 
 function NotFoundComponent() {
   return (
@@ -168,6 +169,7 @@ function RootComponent() {
         <Footer />
         <MobileCta />
         <Toaster position="top-center" />
+        <CookieConsent />
       </I18nProvider>
     </QueryClientProvider>
   );
