@@ -10,7 +10,7 @@ export const Route = createFileRoute("/experiences")({
     seo(
       "/experiences",
       "Souvenirs de voyage dans le désert marocain — Voyager Autrement",
-      "Découvrez une galerie de 11 photos souvenirs d’un voyage dans le désert marocain : paysages, instants de voyage et souvenirs authentiques.",
+      "Découvrez une galerie de 33 photos souvenirs d’un voyage dans le désert marocain : paysages, instants de voyage et souvenirs authentiques.",
     ),
   component: ExperiencesPage,
 });
@@ -32,8 +32,9 @@ function ExperiencesPage() {
         aria-label={localText(lang, { fr: "Galerie de souvenirs de voyage", en: "Travel photo memories", de: "Reisefotogalerie", it: "Galleria di ricordi di viaggio" })}
         className="container-x grid gap-5 py-24 sm:grid-cols-2 lg:grid-cols-3"
       >
-        {Array.from({ length: 24 }, (_, index) => {
+        {Array.from({ length: 34 }, (_, index) => {
           const number = index + 1;
+          if (number === 33) return null;
           return (
             <Reveal key={number} delay={(index % 3) * 100}>
               <figure className="img-zoom relative aspect-[3/4] overflow-hidden rounded-sm">
